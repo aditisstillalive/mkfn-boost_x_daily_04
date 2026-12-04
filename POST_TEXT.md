@@ -26,33 +26,33 @@ Stripe-verified revenue over $7,500.
 
 ## 2. ResalePal (Gibb Holt): play code 1
 
-Quotes https://x.com/makefunai/status/2128683009801175095 · 271/280
+Quotes https://x.com/makefunai/status/2128683009801175095 · 276/280
 
-> masih mikir harus jago ngoding dulu baru bisa bikin app? gibb holt, mahasiswa BYU nol pengalaman coding, bikin resalepal pake AI di replit. foto barang apa aja, keluar harganya. sekarang kira2 $8,000 sebulan @makefunai makefun-gold-oakleaf-oakleaf
+> masih mikir harus jago ngoding dulu baru bisa buat app? gibb holt, mahasiswa BYU nol pengalaman coding, bikin resalepal pake AI di replit. foto barang apa aja, keluar harganya. sekarang dapet kira2 $8,000 sebulan @makefunai makefun-gold-oakleaf-oakleaf
 
-[click to quote](https://x.com/intent/post?text=masih%20mikir%20harus%20jago%20ngoding%20dulu%20baru%20bisa%20bikin%20app%3F%20gibb%20holt%2C%20mahasiswa%20BYU%20nol%20pengalaman%20coding%2C%20bikin%20resalepal%20pake%20AI%20di%20replit.%20foto%20barang%20apa%20aja%2C%20keluar%20harganya.%20sekarang%20kira2%20%248%2C000%20sebulan%20%40makefunai%20makefun-gold-oakleaf-oakleaf&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128683009801175095)
+[click to quote](https://x.com/intent/post?text=masih%20mikir%20harus%20jago%20ngoding%20dulu%20baru%20bisa%20buat%20app%3F%20gibb%20holt%2C%20mahasiswa%20BYU%20nol%20pengalaman%20coding%2C%20bikin%20resalepal%20pake%20AI%20di%20replit.%20foto%20barang%20apa%20aja%2C%20keluar%20harganya.%20sekarang%20dapet%20kira2%20%248%2C000%20sebulan%20%40makefunai%20makefun-gold-oakleaf-oakleaf&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128683009801175095)
 
 Source facts: app that prices anything from a photo; about $8,000 a month now; built with AI on Replit by Gibb Holt, a
 BYU student with zero coding experience.
 
 ## 3. Trading dashboard (Arnold Huamanchauca): play code 2
 
-Quotes https://x.com/makefunai/status/2128616750208221626 · 272/280
+Quotes https://x.com/makefunai/status/2128616750208221626 · 278/280
 
-> berani gak kasih AI megang duit lo? arnold huamanchauca, analis keamanan komputer di SC, bikin dashboard trading pake claude yg langsung trading di akun robinhood dia. katanya sebulan dapet sekitar $3,000 @makefunai makefun-clarinet-chimney-thunder
+> berani gak kasih AI megang duit lo? arnold huamanchauca, analis keamanan komputer di SC, bikin dashboard trading pake claude yg langsung trading di akun robinhood dia. katanya dalam sebulan dapet sekitar $3,000 @makefunai makefun-clarinet-chimney-thunder
 
-[click to quote](https://x.com/intent/post?text=berani%20gak%20kasih%20AI%20megang%20duit%20lo%3F%20arnold%20huamanchauca%2C%20analis%20keamanan%20komputer%20di%20SC%2C%20bikin%20dashboard%20trading%20pake%20claude%20yg%20langsung%20trading%20di%20akun%20robinhood%20dia.%20katanya%20sebulan%20dapet%20sekitar%20%243%2C000%20%40makefunai%20makefun-clarinet-chimney-thunder&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128616750208221626)
+[click to quote](https://x.com/intent/post?text=berani%20gak%20kasih%20AI%20megang%20duit%20lo%3F%20arnold%20huamanchauca%2C%20analis%20keamanan%20komputer%20di%20SC%2C%20bikin%20dashboard%20trading%20pake%20claude%20yg%20langsung%20trading%20di%20akun%20robinhood%20dia.%20katanya%20dalam%20sebulan%20dapet%20sekitar%20%243%2C000%20%40makefunai%20makefun-clarinet-chimney-thunder&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128616750208221626)
 
 Source facts: computer security analyst in SC; trading dashboard built with Claude that trades his Robinhood account;
 "he says" about $3,000 in one month.
 
 ## 4. Harpagia (Ken Law): play code 3
 
-Quotes https://x.com/makefunai/status/2128576452794986530 · 236/280
+Quotes https://x.com/makefunai/status/2128576452794986530 · 242/280
 
-> idle RPG yg isinya teks doang, tahun pertama $155K kata starter story. ken law bikin harpagia pake cursor + chatgpt. gw masih sibuk milih font buat game yg belom jadi wkwk @makefunai makefun-ballad-journal-cosmos
+> idle RPG yg isinya teks doang, tahun pertama dapet $155K kata starter story. ken law bikin harpagia pake cursor + chatgpt. gw masih sibuk milih font buat game yg belom jadi wkwk @makefunai makefun-ballad-journal-cosmos
 
-[click to quote](https://x.com/intent/post?text=idle%20RPG%20yg%20isinya%20teks%20doang%2C%20tahun%20pertama%20%24155K%20kata%20starter%20story.%20ken%20law%20bikin%20harpagia%20pake%20cursor%20%2B%20chatgpt.%20gw%20masih%20sibuk%20milih%20font%20buat%20game%20yg%20belom%20jadi%20wkwk%20%40makefunai%20makefun-ballad-journal-cosmos&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128576452794986530)
+[click to quote](https://x.com/intent/post?text=idle%20RPG%20yg%20isinya%20teks%20doang%2C%20tahun%20pertama%20dapet%20%24155K%20kata%20starter%20story.%20ken%20law%20bikin%20harpagia%20pake%20cursor%20%2B%20chatgpt.%20gw%20masih%20sibuk%20milih%20font%20buat%20game%20yg%20belom%20jadi%20wkwk%20%40makefunai%20makefun-ballad-journal-cosmos&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128576452794986530)
 
 Source facts: Ken Law built Harpagia with Cursor and ChatGPT; per Starter Story, the text-based idle RPG made $155K in
 its first year.
