@@ -64,7 +64,10 @@ quoted by us). make.fun posts more during the day; any newer main post works too
 
 ## Posted
 
-(the 4 post URLs go here once posted)
+1. https://x.com/postduluaja/status/2128798336044110296 (20-0)
+2. https://x.com/postduluaja/status/2128798484094734734 (ResalePal)
+3. https://x.com/postduluaja/status/2128798607759516106 (trading dashboard)
+4. https://x.com/postduluaja/status/2128798708506718602 (Harpagia)
 
 ## Checklist
 
