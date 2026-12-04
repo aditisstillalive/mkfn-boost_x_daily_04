@@ -20,6 +20,7 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const OPENS = Date.parse('2026-12-04T08:00:00Z');
 const CLOSES = Date.parse('2026-12-05T08:00:00Z');
 const MAX_POSTS = 4;
+const ENTRY_ACCOUNT = 'postduluaja'; // the X account POST_TEXT.md's drafts are written for (a mismatch only warns)
 const TWITTER_EPOCH = 1288834974657n;
 
 const STATUS_URL =
@@ -76,10 +77,18 @@ for (const p of posts) {
 }
 if (handles.size > 1) fail(`posts come from ${handles.size} accounts (${[...handles].join(', ')}); one allowed`);
 
+const [only] = handles;
+if (only !== undefined && only !== ENTRY_ACCOUNT) {
+  console.error(`warning: posts are by @${only}, but this entry's drafts were written for @${ENTRY_ACCOUNT}`);
+}
+
 for (const p of posts) {
   const t = postTime(p.id);
+  const when = new Date(t).toISOString();
   if (t < OPENS || t >= CLOSES) {
-    console.error(`warning: ${p.url} was posted ${new Date(t).toISOString()}, outside the bounty window`);
+    console.error(`warning: ${p.url} was posted ${when}, outside the bounty window`);
+  } else {
+    console.error(`  ${p.id}  posted ${when}`);
   }
 }
 
